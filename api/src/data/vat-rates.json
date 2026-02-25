@@ -1,0 +1,10 @@
+{
+  "ES": { "standard": 21, "clothing": 21, "accessories": 21, "children_clothing": 10 },
+  "DE": { "standard": 19, "clothing": 19, "accessories": 19, "children_clothing": 7 },
+  "FR": { "standard": 20, "clothing": 20, "accessories": 20, "children_clothing": 5.5 },
+  "IT": { "standard": 22, "clothing": 22, "accessories": 22, "children_clothing": 5 },
+  "PT": { "standard": 23, "clothing": 13, "accessories": 23, "children_clothing": 6 },
+  "NL": { "standard": 21, "clothing": 21, "accessories": 21, "children_clothing": 9 },
+  "BE": { "standard": 21, "clothing": 21, "accessories": 21, "children_clothing": 6 },
+  "AT": { "standard": 20, "clothing": 10, "accessories": 20, "children_clothing": 10 }
+}
